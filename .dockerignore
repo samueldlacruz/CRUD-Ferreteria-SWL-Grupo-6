@@ -1,0 +1,11 @@
+node_modules
+vendor
+.git
+.env
+.gitignore
+*.md
+storage/logs/*
+storage/framework/cache/data/*
+storage/framework/sessions/*
+storage/framework/views/*
+public/build
