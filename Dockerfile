@@ -1,7 +1,8 @@
-FROM php:8.3-apache
+FROM php:8.4-apache
 
 RUN apt-get update && apt-get install -y \
     libpq-dev \
+    unzip \
     && docker-php-ext-install pgsql pdo_pgsql
 
 RUN a2enmod rewrite
@@ -14,11 +15,9 @@ WORKDIR /var/www/html
 
 COPY . .
 
-RUN composer install --no-interaction --optimize-autoloader --no-dev
+RUN composer install --no-interaction --optimize-autoloader
 
-RUN php artisan config:cache \
-    && php artisan route:cache \
-    && php artisan view:cache
+RUN cp .env.example .env && php artisan key:generate --force && php artisan view:cache && rm .env
 
 RUN chown -R www-data:www-data /var/www/html/storage /var/www/html/bootstrap/cache
 
