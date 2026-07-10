@@ -1,0 +1,51 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: ferreteria_app
+    ports:
+      - "8080:80"
+    environment:
+      APP_ENV: local
+      APP_DEBUG: true
+      DB_CONNECTION: pgsql
+      DB_HOST: db
+      DB_PORT: 5432
+      DB_DATABASE: ferreteria
+      DB_USERNAME: ferreteria_user
+      DB_PASSWORD: ferreteria_pass
+    volumes:
+      - .:/var/www/html
+      - /var/www/html/vendor
+    depends_on:
+      db:
+        condition: service_healthy
+    networks:
+      - ferreteria_network
+
+  db:
+    image: postgres:16-alpine
+    container_name: ferreteria_db
+    ports:
+      - "5433:5432"
+    environment:
+      POSTGRES_DB: ferreteria
+      POSTGRES_USER: ferreteria_user
+      POSTGRES_PASSWORD: ferreteria_pass
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ferreteria_user -d ferreteria"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+    networks:
+      - ferreteria_network
+
+volumes:
+  postgres_data:
+
+networks:
+  ferreteria_network:
+    driver: bridge
