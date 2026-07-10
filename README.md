@@ -1,3 +1,21 @@
+# Proyecto Final - Grupo 6
+
+**Escuela:** Ingeniería y Tecnología  
+**Asignatura:** Desarrollo de proyectos con Software Libre  
+**Facilitador:** Maikel Aparicio Reytor  
+
+| Participante | ID | Carrera |
+|---|---|---|
+| Dilares Acosta Turbi | 100075228 | Informática Gerencial |
+| Samuel de la Cruz G. | 100054452 | Ing. en Software |
+| Carlos Grullón | 100023825 | Ing. en Software |
+| Rawdys A. Arias | 100081085 | Ing. en Software |
+| Eliomar R. Aguilera | 100065503 | Ing. en Software |
+| Angel J. Duran P. | 100045975 | Ing. en Software |
+| David Adames Castillo | 100044740 | Ing. en Software |
+
+---
+
 # Sistema de Gestión - Ferretería
 
 Aplicación web CRUD para gestión de ferretería desarrollada con Laravel 13, PHP 8.3+, PostgreSQL y Bootstrap 5.
