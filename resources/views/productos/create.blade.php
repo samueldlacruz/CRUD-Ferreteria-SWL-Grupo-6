@@ -69,13 +69,13 @@
                                 @enderror
                             </div>
                             <div class="col-md-6 mb-3">
-                                <label for="proveedor_id" class="form-label">Proveedor</label>
+                                <label for="proveedor_id" class="form-label">Proveedor <span class="text-danger">*</span></label>
                                 <select class="form-select @error('proveedor_id') is-invalid @enderror"
-                                    id="proveedor_id" name="proveedor_id">
-                                    <option value="">Sin proveedor</option>
+                                    id="proveedor_id" name="proveedor_id" required>
+                                    <option value="" disabled selected>Seleccione un proveedor</option>
                                     @foreach ($proveedores as $proveedor)
                                         <option value="{{ $proveedor->id }}" {{ old('proveedor_id') == $proveedor->id ? 'selected' : '' }}>
-                                            {{ $proveedor->nombre }}
+                                            {{ $proveedor->nombre_empresa }}
                                         </option>
                                     @endforeach
                                 </select>

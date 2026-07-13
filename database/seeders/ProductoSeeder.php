@@ -16,9 +16,7 @@ class ProductoSeeder extends Seeder
                 'precio' => 150.00,
                 'stock' => 50,
                 'categoria_id' => 1,
-                'proveedor_id' => null,
-                'created_at' => now(),
-                'updated_at' => now(),
+                'proveedor_id' => 1,
             ],
             [
                 'nombre' => 'Cemento',
@@ -26,9 +24,7 @@ class ProductoSeeder extends Seeder
                 'precio' => 280.00,
                 'stock' => 100,
                 'categoria_id' => 2,
-                'proveedor_id' => null,
-                'created_at' => now(),
-                'updated_at' => now(),
+                'proveedor_id' => 2,
             ],
             [
                 'nombre' => 'Pintura blanca',
@@ -36,9 +32,7 @@ class ProductoSeeder extends Seeder
                 'precio' => 450.00,
                 'stock' => 30,
                 'categoria_id' => 3,
-                'proveedor_id' => null,
-                'created_at' => now(),
-                'updated_at' => now(),
+                'proveedor_id' => 3,
             ],
         ]);
     }

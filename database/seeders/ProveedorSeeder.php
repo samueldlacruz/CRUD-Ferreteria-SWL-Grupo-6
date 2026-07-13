@@ -11,31 +11,25 @@ class ProveedorSeeder extends Seeder
     {
         DB::table('proveedores')->insert([
             [
-                'nombre' => 'Distribuidora del Norte',
+                'nombre_empresa' => 'Distribuidora del Norte',
                 'contacto' => 'Carlos López',
                 'telefono' => '555-0101',
-                'email' => 'carlos@distnorte.com',
+                'correo' => 'carlos@distnorte.com',
                 'direccion' => 'Av. Industrial 123',
-                'created_at' => now(),
-                'updated_at' => now(),
             ],
             [
-                'nombre' => 'Constructora del Valle',
+                'nombre_empresa' => 'Constructora del Valle',
                 'contacto' => 'María García',
                 'telefono' => '555-0102',
-                'email' => 'maria@construevalle.com',
+                'correo' => 'maria@construevalle.com',
                 'direccion' => 'Blvd. Construcción 456',
-                'created_at' => now(),
-                'updated_at' => now(),
             ],
             [
-                'nombre' => 'Pinturas y Más',
+                'nombre_empresa' => 'Pinturas y Más',
                 'contacto' => 'José Martínez',
                 'telefono' => '555-0103',
-                'email' => 'jose@pinturasyamas.com',
+                'correo' => 'jose@pinturasyamas.com',
                 'direccion' => 'Calle del Color 789',
-                'created_at' => now(),
-                'updated_at' => now(),
             ],
         ]);
     }

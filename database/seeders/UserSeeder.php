@@ -13,10 +13,11 @@ class UserSeeder extends Seeder
         DB::table('usuarios')->insert([
             [
                 'nombre' => 'Administrador',
-                'email' => 'admin@ferreteria.test',
+                'apellido' => 'Sistema',
+                'username' => 'admin',
                 'password' => Hash::make('password'),
-                'created_at' => now(),
-                'updated_at' => now(),
+                'rol' => 'admin',
+                'estado' => true,
             ],
         ]);
     }
