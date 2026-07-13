@@ -8,7 +8,9 @@ class Proveedor extends Model
 {
     protected $table = 'proveedores';
 
-    protected $fillable = ['nombre', 'contacto', 'telefono', 'email', 'direccion'];
+    public $timestamps = false;
+
+    protected $fillable = ['nombre_empresa', 'contacto', 'telefono', 'correo', 'direccion'];
 
     public function productos()
     {

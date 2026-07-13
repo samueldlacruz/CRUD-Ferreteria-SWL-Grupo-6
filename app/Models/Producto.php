@@ -8,6 +8,8 @@ class Producto extends Model
 {
     protected $table = 'productos';
 
+    public $timestamps = false;
+
     protected $fillable = ['nombre', 'descripcion', 'precio', 'stock', 'categoria_id', 'proveedor_id'];
 
     public function categoria()

@@ -19,7 +19,7 @@ class StoreProductoRequest extends FormRequest
             'precio' => 'required|numeric|min:0',
             'stock' => 'required|integer|min:0',
             'categoria_id' => 'required|integer|exists:categorias,id',
-            'proveedor_id' => 'nullable|integer|exists:proveedores,id',
+            'proveedor_id' => 'required|integer|exists:proveedores,id',
         ];
     }
 
@@ -34,6 +34,8 @@ class StoreProductoRequest extends FormRequest
             'stock.min' => 'El stock no puede ser negativo.',
             'categoria_id.required' => 'La categoría es obligatoria.',
             'categoria_id.exists' => 'La categoría seleccionada no existe.',
+            'proveedor_id.required' => 'El proveedor es obligatorio.',
+            'proveedor_id.exists' => 'El proveedor seleccionado no existe.',
         ];
     }
 }

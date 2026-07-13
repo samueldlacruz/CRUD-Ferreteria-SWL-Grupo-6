@@ -14,12 +14,11 @@ return new class extends Migration
 
         Schema::create('proveedores', function (Blueprint $table) {
             $table->id();
-            $table->string('nombre');
+            $table->string('nombre_empresa');
             $table->string('contacto')->nullable();
             $table->string('telefono')->nullable();
-            $table->string('email')->nullable();
+            $table->string('correo')->nullable();
             $table->text('direccion')->nullable();
-            $table->timestamps();
         });
     }
 

@@ -19,7 +19,7 @@ class ProductoController extends Controller
     public function create()
     {
         $categorias = Categoria::orderBy('nombre')->get();
-        $proveedores = Proveedor::orderBy('nombre')->get();
+        $proveedores = Proveedor::orderBy('nombre_empresa')->get();
         return view('productos.create', compact('categorias', 'proveedores'));
     }
 
@@ -33,7 +33,7 @@ class ProductoController extends Controller
     public function edit(Producto $producto)
     {
         $categorias = Categoria::orderBy('nombre')->get();
-        $proveedores = Proveedor::orderBy('nombre')->get();
+        $proveedores = Proveedor::orderBy('nombre_empresa')->get();
         return view('productos.edit', compact('producto', 'categorias', 'proveedores'));
     }
 

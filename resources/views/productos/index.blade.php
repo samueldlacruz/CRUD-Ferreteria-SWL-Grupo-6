@@ -29,7 +29,7 @@
                         <td>${{ number_format($producto->precio, 2) }}</td>
                         <td>{{ $producto->stock }}</td>
                         <td>{{ $producto->categoria->nombre ?? '—' }}</td>
-                        <td>{{ $producto->proveedor->nombre ?? '—' }}</td>
+                        <td>{{ $producto->proveedor->nombre_empresa ?? '—' }}</td>
                         <td>
                             <a href="{{ route('productos.edit', $producto) }}" class="btn btn-sm btn-warning">Editar</a>
                             <form action="{{ route('productos.destroy', $producto) }}" method="POST" class="d-inline"
